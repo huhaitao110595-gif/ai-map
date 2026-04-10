@@ -1,0 +1,69 @@
+<svg width='595' height='1400' xmlns='http://www.w3.org/2000/svg' style='background-color: #F4F6F8;'>
+  <g>
+    <!-- Stage 1 -->
+    <rect x='20' y='20' width='555' height='200' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='50' font-family='Arial' font-size='24' fill='#1F3F75'>前期准备</text>
+    <text x='30' y='100' font-family='Arial' font-size='16' fill='#2F5A9A'>Research Background</text>
+    <text x='30' y='130' font-family='Arial' font-size='16' fill='#2F5A9A'>Significance/Object</text>
+    <path d='M300,220 L300,240' stroke='#1F3F75' stroke-width='2'/
+
+    <!-- Stage 2 -->
+    <rect x='20' y='240' width='555' height='300' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='270' font-family='Arial' font-size='24' fill='#1F3F75'>理论建构</text>
+    <text x='30' y='310' font-family='Arial' font-size='16' fill='#2F5A9A'>Literature Review</text>
+    <text x='200' y='310' font-family='Arial' font-size='16' fill='#2F5A9A'>Theoretical Framework</text>
+    <text x='370' y='310' font-family='Arial' font-size='16' fill='#2F5A9A'>Hypotheses</text>
+    <path d='M300,540 L300,560' stroke='#1F3F75' stroke-width='2'/
+
+    <!-- Stage 3 -->
+    <rect x='20' y='560' width='555' height='200' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='590' font-family='Arial' font-size='24' fill='#1F3F75'>研究设计</text>
+    <text x='30' y='630' font-family='Arial' font-size='16' fill='#2F5A9A'>Demand-side Survey</text>
+    <text x='30' y='660' font-family='Arial' font-size='16' fill='#2F5A9A'>Supply-side Interviews</text>
+    <path d='M300,760 L300,780' stroke='#1F3F75' stroke-width='2'/
+
+    <!-- Stage 4 -->
+    <rect x='20' y='780' width='555' height='300' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='810' font-family='Arial' font-size='24' fill='#1F3F75'>实施与分析</text>
+    <text x='30' y='850' font-family='Arial' font-size='16' fill='#2F5A9A'>Implementation</text>
+    <text x='30' y='880' font-family='Arial' font-size='16' fill='#2F5A9A'>Quantitative Analysis</text>
+    <text x='30' y='910' font-family='Arial' font-size='16' fill='#2F5A9A'>Qualitative Analysis</text>
+    <rect x='30' y='940' width='535' height='40' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='250' y='965' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Summary Bar</text>
+    <path d='M300,1020 L300,1040' stroke='#1F3F75' stroke-width='2'/
+
+    <!-- Stage 5 -->
+    <rect x='20' y='1040' width='555' height='400' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='1070' font-family='Arial' font-size='24' fill='#1F3F75'>研究输出</text>
+    <rect x='30' y='1110' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='150' y='1180' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 1</text>
+    <rect x='310' y='1110' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='430' y='1180' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 2</text>
+    <rect x='30' y='1260' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='150' y='1330' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 3</text>
+    <rect x='310' y='1260' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='430' y='1330' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 4</text>
+    <rect x='30' y='1410' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='150' y='1480' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 5</text>
+    <rect x='310' y='1410' width='240' height='130' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='430' y='1480' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Output 6</text>
+    <path d='M300,1820 L300,1840' stroke='#1F3F75' stroke-width='2'/
+
+    <!-- Practical Value Section -->
+    <rect x='20' y='1840' width='555' height='300' rx='15' ry='15' fill='#FFFFFF' stroke='#DCE5F1' stroke-width='2' filter='url(#shadow)'/>
+    <text x='30' y='1870' font-family='Arial' font-size='24' fill='#1F3F75'>实践价值</text>
+    <rect x='30' y='1910' width='240' height='60' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='150' y='1940' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Value 1</text>
+    <rect x='310' y='1910' width='240' height='60' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='430' y='1940' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Value 2</text>
+    <rect x='30' y='1970' width='240' height='60' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='150' y='2000' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Value 3</text>
+    <rect x='310' y='1970' width='240' height='60' fill='#DCE5F1' stroke='#1F3F75' stroke-width='1'/>
+    <text x='430' y='2000' font-family='Arial' font-size='16' fill='#1F3F75' text-anchor='middle'>Value 4</text>
+  </g>
+  <defs>
+    <filter id='shadow'>
+      <feDropShadow dx='0' dy='1' stdDeviation='1' flood-color='rgba(0,0,0,0.2)'/>
+    </filter>
+  </defs>
+</svg>
